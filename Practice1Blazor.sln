@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Practice1Blazor", "Practice1Blazor\Practice1Blazor.csproj", "{EE8FAB7F-7EFB-44E3-8441-F02C619ED358}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE8FAB7F-7EFB-44E3-8441-F02C619ED358}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE8FAB7F-7EFB-44E3-8441-F02C619ED358}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE8FAB7F-7EFB-44E3-8441-F02C619ED358}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE8FAB7F-7EFB-44E3-8441-F02C619ED358}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6B17005F-ED9B-42BA-97BD-B801838597E1}
+	EndGlobalSection
+EndGlobal
